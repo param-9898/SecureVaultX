@@ -1,0 +1,40 @@
+# SecureVault - Top-Level Dependencies
+# =====================================
+# This file lists ONLY direct dependencies.
+# Use pip-compile to generate pinned requirements.txt
+#
+# Generate pinned requirements:
+#   pip-compile requirements.in -o requirements.txt --generate-hashes
+#
+# Python version: >=3.11,<3.13
+
+# === Core Cryptography ===
+# Pinned for security stability
+cryptography>=41.0.0,<43.0.0
+
+# === GUI Framework ===
+# Qt for Python - PySide6
+PySide6>=6.5.0,<6.8.0
+
+# === Password Hashing (Argon2id) ===
+# OWASP recommended for password-based key derivation
+argon2-cffi>=23.1.0,<24.0.0
+
+# === Post-Quantum Cryptography ===
+# Required for quantum-safe encryption
+# Note: liboqs-python requires liboqs C library to be installed
+# On Windows, kyber-py is easier to install
+kyber-py>=0.1.0
+
+# === System Monitoring ===
+# For Device Status screen
+psutil>=5.9.0
+
+# === File Operations ===
+# For secure file deletion (send to recycle bin)
+send2trash>=1.8.0
+
+# === Web Framework ===
+# Flask for web interface
+flask>=3.0.0
+werkzeug>=3.0.0

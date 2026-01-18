@@ -1,0 +1,71 @@
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments (NEVER COMMIT)
+.venv/
+venv/
+ENV/
+env/
+
+# Distribution
+build/
+dist/
+*.egg-info/
+*.egg
+wheels/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-*
+
+# Environment files (may contain secrets)
+.env
+.env.local
+*.env
+
+# Logs
+*.log
+logs/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === SecureVault Specific ===
+
+# Encrypted vault files (gitignore by default)
+*.svef
+
+# Key files (NEVER COMMIT)
+*.key
+*.pem
+*_keys.json
+securevault_keys.json
+
+# Vault databases
+*.vault
+*.vault.db
+
+# Temporary decrypted files
+*.decrypted
+*.tmp
+
+# Audit logs (may contain sensitive metadata)
+audit.log
+
+# Local configuration overrides
+config.local.json
+
